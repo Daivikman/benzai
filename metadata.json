@@ -1,0 +1,7 @@
+{
+  "name": "BENZAI Code Assistant",
+  "description": "A futuristic AI coding assistant that generates, explains, debugs, and optimizes code within a simulated VS Code environment. Features multiple AI modes, language selection, and voice command integration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
